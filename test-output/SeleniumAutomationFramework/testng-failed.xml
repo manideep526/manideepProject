@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [SeleniumAutomationFramework]" guice-stage="DEVELOPMENT">
+  <parameter name="browser" value="chrome"/>
+  <listeners>
+    <listener class-name="com.reusable.TestListener"/>
+  </listeners>
+  <test thread-count="5" name="LoginDemoSuite(failed)">
+    <classes>
+      <class name="com.automation.PracticeFrameworks.LoginDemoSuite">
+        <methods>
+          <include name="invalidLogin" invocation-numbers="0"/>
+          <include name="afterTest"/>
+          <include name="beforeTest"/>
+          <include name="beforeTest"/>
+          <include name="initializeDriver"/>
+          <include name="closeBrowser"/>
+        </methods>
+      </class> <!-- com.automation.PracticeFrameworks.LoginDemoSuite -->
+    </classes>
+  </test> <!-- LoginDemoSuite(failed) -->
+</suite> <!-- Failed suite [SeleniumAutomationFramework] -->
